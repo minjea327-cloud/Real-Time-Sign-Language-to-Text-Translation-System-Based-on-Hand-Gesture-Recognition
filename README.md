@@ -44,7 +44,7 @@
    python sign_minecraft.py
    ```
 5. **실시간 수어 인식 및 연동 실험 (Raspberry Pi 5)**
-   - `sign_recognition.py` 내 `MOBIUS_URL`을 호스트 PC의 IPv4 주소로 설정한 뒤 실행한다.
+   - `sign_recognition.py` 내 `MOBIUS 서버주소`를 호스트 PC의 IPv4 주소로 설정한 뒤 실행한다.
    ```bash
    python3 sign_recognition.py
    ```
