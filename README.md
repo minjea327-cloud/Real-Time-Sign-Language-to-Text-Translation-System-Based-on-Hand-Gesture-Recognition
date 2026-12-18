@@ -80,3 +80,4 @@
 | **`sign_minecraft.py`** | PC (Windows 11) | 실행 시 Mobius 컨테이너에 구독(Subscription)을 생성하고 MQTT 브로커(`/oneM2M/req/Mobius2/SAIOTS_Test/json`)에 연결한다. 수어 알림이 수신되면 JSON에서 `con` 값을 파싱하고 `mcpi`의 `postToChat()`을 호출해 마인크래프트 채팅창에 자막을 출력한다. |
 
 ---
+유튜브 데모영상: https://youtu.be/XM4DlRkTPQI  
